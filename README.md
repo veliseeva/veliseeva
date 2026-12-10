@@ -10,11 +10,11 @@
 
 ### 🚀 Мои проекты по автоматизации тестирования
 
-#### 1. <a target="_blank" href="https://github.com/veliseeva/NASA-UI-tests">Фреймворк для UI-автоматизации сайта NASA</a>
+#### 1. <a target="_blank" href="https://github.com/veliseeva/web-ui-automation-framework">NASA E2E Automation Framework</a>
 - **Стек:** `Python`, `Pytest`, `Selenium`, `Selene`, `Selenoid`, `Jenkins`, `Allure Report`, `Docker`
 - **Ключевые решения:** реализован обход WAF и Rate Limiting (Jitter-задержки, подмена заголовков), механизм асинхронного сбора видео из Docker-контейнеров Selenoid (Smart Polling), а также reverse-proxy на Cloudflare Workers для гарантированной доставки уведомлений в Telegram.
 
-#### 2. <a target="_blank" href="https://github.com/veliseeva/Inaturalist_API_and_mobile_tests">Фреймворк для API и Mobile-тестирования iNaturalist</a>
+#### 2. <a target="_blank" href="https://github.com/veliseeva/mobile-api-automation-framework">Inaturalist API and Mobile Automation Framework</a>
 - **Стек:** `Python`, `Pytest`, `Requests`, `Appium`, `BrowserStack`, `Jenkins`, `Allure Report`
 - **Ключевые решения:** двухэтапная OAuth2-аутентификация (обмен на JWT), JSON-схемы валидации, запуск мобильных тестов на трех окружениях (эмулятор, реальное устройство, облако BrowserStack) с полной очисткой тестовых артефактов.
 
@@ -57,13 +57,6 @@
 
 ### 📚 Дополнительное образование
 <table width="100%" border="0">
-  <tr>
-    <td width="13%" valign="middle"><img src="design/qa.avif" alt="QA"></td>
-    <td valign="middle">
-      <b>QA Automation Testing</b> — самостоятельное обучение.<br>
-      <b>Manual QA Testing</b> — самостоятельное обучение.
-    </td>
-  </tr>
   <tr>
     <td width="13%" valign="middle"><img src="design/stepik.jpg" alt="Stepik"></td>
     <td valign="middle">
